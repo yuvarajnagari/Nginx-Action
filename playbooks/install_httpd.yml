@@ -1,7 +1,7 @@
 # Main Play
 ---
 - name: Install and configure HTTPD web server
-  hosts: santosh
+  hosts: narendra
   become: true
   gather_facts: true
 
